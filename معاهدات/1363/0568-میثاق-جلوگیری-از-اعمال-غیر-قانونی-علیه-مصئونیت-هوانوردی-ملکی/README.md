@@ -1,0 +1,6 @@
+# میثاق جلوگیری از اعمال غیر قانونی علیه مصئونیت هوانوردی ملکی
+
+- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=1563>
+- Date: 1984-10-22 (Official Gazette issue 568 publication date (1363/07/30 Solar Hijri, converted to Gregorian).)
+- Text layer: ocr (Tesseract 5.4, tessdata_best fas+pus, 300 dpi) of the Ministry of Justice issue scan
+- Units: full text (no article headings found)
