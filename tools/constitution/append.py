@@ -6,8 +6,13 @@ Dari or Pashto by the United Nations, so the English texts from un.org (an offic
 international/<name>/ (one Markdown file per article, a preamble file and a README). With --commit the script
 makes one commit per instrument (Kind: reference).
 
+With --pashto it instead writes the Pashto text of the Constitution (Article 16: Pashto and Dari are official) from
+the Ministry of Justice page into قانون-اساسی/1382-قانون-اساسی-افغانستان/پښتو/ (one file per article; the
+article headings are Pashto ordinals, numbered in page order and checked at every chapter start).
+
 Usage (stdlib only, Python 3.10+), from the repository root:
     python tools/constitution/append.py --cache <dir> [--commit]
+    python tools/constitution/append.py --cache <dir> --pashto [--commit]
 
 The articles are parsed from the un.org page headings ("Article N") and paragraphs/list items (ordered-list items
 get their number or letter). The sha256 of each fetched page is listed in the instrument's README.md.
@@ -185,12 +190,88 @@ def commit(ins, arts):
     subprocess.run(git + ['commit', '-q', '-m', msg], check=True, env=env)
 
 
+PS_URL = ('https://moj.gov.af/ps/%D8%AF-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D8%A7%D9%81%D8%B0-'
+          '%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86')
+PS_DIR = os.path.join('قانون-اساسی', '1382-قانون-اساسی-افغانستان', 'پښتو')
+# Ordinal headings of the official page checked against their numbers (one per chapter start, and the last).
+PS_CHECK = {1: 'لومړۍ', 22: 'دوه ويشتمه', 60: 'شپېتمه', 71: 'يو اويايمه', 81: 'يواتيايمه', 110: 'يوسلو لسمه',
+            116: 'يوسلو شپاړسمه', 136: 'يوسلو شپږ دېرشمه', 143: 'يوسلو دري څلوېښتمه', 149: 'يوسلو نهه څلوېښتمه',
+            151: 'يوسلو يو پنځوسمه', 157: 'يوسلو اوه پنځوسمه', 162: 'يوسلو دوه شپېتمه'}
+
+
+def parse_pashto(t):
+    """Paragraphs of the Ministry of Justice page; 'Nth ماده' paragraphs open articles, numbered in page order."""
+    a = t.find('<div class="lead">')
+    b = t.find('</div>', t.find('يوسلو دوه شپېتمه ماده'))
+    ps = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x.replace('<br />', ' ')))).strip()
+          for x in re.findall(r'<p[^>]*>(.*?)</p>', t[a:b], re.S)]
+    ps = [x for x in ps if x]
+    arts, struct, chap, cur = [], [], None, None
+    for i, x in enumerate(ps):
+        if re.search(r'ماده\s*:?\s*$', x) and len(x) < 40:
+            cur = [len(arts) + 1, re.sub(r'\s*:\s*$', '', x), []]; arts.append(cur)
+            if chap:
+                struct.append((chap, cur[0])); chap = None
+        elif re.search(r'فصل', x) and len(x) < 60:
+            chap, cur = x, None
+        elif chap is not None and cur is None:
+            chap += ' - ' + x  # chapter title printed on its own line
+        elif cur is not None:
+            cur[2].append(x)
+    assert len(arts) == 162, len(arts)
+    for n, w in PS_CHECK.items():
+        assert arts[n - 1][1].startswith(w), (n, arts[n - 1][1])
+    return arts, struct
+
+
+def build_pashto(cache):
+    raw = fetch(PS_URL, os.path.join(cache, 'moj-pashto.html'))
+    arts, struct = parse_pashto(raw.decode('utf-8'))
+    folder = os.path.join(ROOT, PS_DIR)
+    rows = []
+    for n, head, body in arts:
+        fn = 'ماده-%03d.md' % n
+        write(os.path.join(folder, fn), '# %s\n\n%s\n' % (head, '\n\n'.join(body)))
+        rows.append('| %d | %s | [%s](%s) |' % (n, head, fn, fn))
+    lines = ['# د افغانستان اساسي قانون (پښتو متن)', '',
+             'Pashto text of the Constitution of Afghanistan (1382 / 2004). Pashto and Dari are the official languages '
+             '(Article 16); the Dari text is in the parent folder.', '',
+             '- Source: Ministry of Justice of Afghanistan, "د افغانستان نافذ اساسي قانون", <%s>' % PS_URL,
+             '- sha256 of the source page: `%s`' % hashlib.sha256(raw).hexdigest(),
+             '- Units: %d articles (the page does not carry the preamble)' % len(arts),
+             '- Promulgated and in force: 6 Dalw 1382 (2004-01-26), Article 162', '',
+             '## Chapters', '', '| Chapter | First article |', '| --- | ---: |']
+    lines += ['| %s | %d |' % (c, n) for c, n in struct]
+    lines += ['', '## Files', '', '| Article | Heading | File |', '| ---: | --- | --- |'] + rows
+    write(os.path.join(folder, 'README.md'), '\n'.join(lines) + '\n')
+    return len(arts)
+
+
+def commit_pashto(n):
+    env = dict(os.environ, GIT_AUTHOR_NAME='قانون اساسی افغانستان (1382)',
+               GIT_AUTHOR_EMAIL='constitution-1382@moj.gov.af.invalid', GIT_AUTHOR_DATE='2004-01-26T12:00:00+0430',
+               GIT_COMMITTER_NAME='Lexifina', GIT_COMMITTER_EMAIL='afghanistan-law@lexifina.com')
+    env.pop('GIT_COMMITTER_DATE', None)
+    msg = ('د افغانستان اساسي قانون: پښتو متن\n\nPashto text of the Constitution of Afghanistan (1382 / 2004), %d '
+           'articles, from the Ministry of Justice.\n\nIn-force: 2004-01-26\nSource: %s\nKind: constitution\n' % (n, PS_URL))
+    git = ['git', '-C', ROOT, '-c', 'user.name=Lexifina', '-c', 'user.email=afghanistan-law@lexifina.com']
+    subprocess.run(git + ['add', '--sparse', PS_DIR, 'tools/constitution/append.py'], check=True)
+    subprocess.run(git + ['commit', '-q', '-m', msg], check=True, env=env)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cache', required=True)
     ap.add_argument('--commit', action='store_true')
+    ap.add_argument('--pashto', action='store_true', help='only the Pashto text of the Constitution')
     a = ap.parse_args()
     os.makedirs(a.cache, exist_ok=True)
+    if a.pashto:
+        n = build_pashto(a.cache)
+        print('pashto', n, 'articles')
+        if a.commit:
+            commit_pashto(n)
+        return
     for ins in INSTRUMENTS:
         arts = build(ins, a.cache)
         print(ins['name'], arts, 'articles')
