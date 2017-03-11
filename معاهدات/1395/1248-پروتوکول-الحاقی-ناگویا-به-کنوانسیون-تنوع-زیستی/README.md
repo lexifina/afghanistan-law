@@ -1,6 +1,12 @@
-# پروتوکول الحاقی ناگویا به کنوانسیون تنوع زیستی
+# پروتوکول ‌الحاقی ‌ناگویا‌ به‌ کنوانسیون ‌تنوع ‌زیستی
 
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=4463>
-- Date: 2017-03-11 (Official Gazette issue 1248 publication date (1395/12/21 Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital (legacy font text layer repaired from the embedded font)
-- Units: full text (no article headings found)
+جریدۀ رسمی شماره 1248، مؤرخ 1395/12/21 (Official Gazette No. 1248, 2017-03-11).
+
+Source: Ministry of Justice law database, http://laws.moj.gov.af/ShowLawPersian.aspx (file OG_01248.pdf), Dari text from the PDF's own text layer, from page 189.
+
+Status the database gives (read 2026-11-27): ملغی.
+
+| File | Article |
+| --- | --- |
+| [ماده-001](ماده-001.md) | مادۀ اول |
+| [ماده-002](ماده-002.md) | مادۀ دوم |
