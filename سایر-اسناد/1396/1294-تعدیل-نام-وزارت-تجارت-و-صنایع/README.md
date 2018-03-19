@@ -1,6 +1,12 @@
 # تعدیل ‌نام وزارت‌ تجارت‌ و صنایع
 
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=5470>
-- Date: 2018-03-19 (Official Gazette issue 1294 publication date (١٣۹۶/۱۲/۲۸ Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital
-- Units: full text (no article headings found)
+جریدۀ رسمی شماره 1294، مؤرخ 1396/12/28 (Official Gazette No. 1294, 2018-03-19).
+
+Source: Ministry of Justice law database, http://laws.moj.gov.af/ShowLawPersian.aspx (file OG_01294.pdf), Dari text from the PDF's own text layer, from page 16.
+
+Status the database gives (read 2026-11-27): ملغی.
+
+| File | Article |
+| --- | --- |
+| [ماده-001](ماده-001.md) | مادۀ اول |
+| [ماده-002](ماده-002.md) | مادۀ دوم |
