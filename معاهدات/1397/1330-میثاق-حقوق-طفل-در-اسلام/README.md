@@ -1,6 +1,6 @@
 # میثاق حقوق طفل در اسلام
 
 - Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=5552>
-- Date: 2019-02-24 (Official Gazette issue 1330 publication date (١٣۹۷/۱۲/۵ Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital
+- Date: 2019-02-24 (Official Gazette issue 1330 publication date (1397/12/5 Solar Hijri, converted to Gregorian).)
+- Text layer: born-digital (legacy font text layer repaired from the embedded font)
 - Units: full text (no article headings found)
