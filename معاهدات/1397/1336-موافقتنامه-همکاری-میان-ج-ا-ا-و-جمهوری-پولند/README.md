@@ -1,6 +1,16 @@
 # موافقتنامه همکاری میان ج.ا.ا و جمهوری پولند
 
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=12558>
-- Date: 2019-03-18 (Official Gazette issue 1336 publication date (١٣۹۷/۱۲/۲۷ Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital
-- Units: full text (no article headings found)
+جریدۀ رسمی شماره 1336، مؤرخ 1397/12/27 (Official Gazette No. 1336, 2019-03-18).
+
+Source: Ministry of Justice law database, http://laws.moj.gov.af/ShowLawPersian.aspx (file OG_01336.pdf), Dari text from the PDF's own text layer, from page 10.
+
+Status the database gives (read 2026-11-27): ملغی.
+
+| File | Article |
+| --- | --- |
+| [ماده-001](ماده-001.md) | مادۀ اول |
+| [ماده-002](ماده-002.md) | مادۀ دوم |
+| [ماده-003](ماده-003.md) | مادۀ سوم |
+| [ماده-004](ماده-004.md) | مادۀ چهارم |
+| [ماده-005](ماده-005.md) | مادۀ پنجم |
+| [ماده-006](ماده-006.md) | مادۀ ششم |
