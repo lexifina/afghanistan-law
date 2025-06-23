@@ -1,6 +1,23 @@
 # قانون تنظیم مشاعره ها
 
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=18590>
-- Date: 2025-06-23 (Official Gazette issue 1469 publication date (۱۴۴۶/۱۲/۲۶ Hijri Qamari, converted to Gregorian).)
-- Text layer: born-digital
-- Units: full text (no article headings found)
+جریدۀ رسمی شماره 1469، مؤرخ 1404/04/02 (Official Gazette No. 1469, 2025-06-23).
+
+Source: Ministry of Justice law database, http://laws.moj.gov.af/ShowLawPersian.aspx (file OG_01469.pdf), Dari text from the PDF's own text layer, from page 16.
+
+Status the database gives (read 2026-11-27): نافذ.
+
+| File | Article |
+| --- | --- |
+| [ماده-001](ماده-001.md) | مادۀ اول |
+| [ماده-002](ماده-002.md) | مادۀ دوم |
+| [ماده-003](ماده-003.md) | مادۀ سوم |
+| [ماده-004](ماده-004.md) | مادۀ چهارم |
+| [ماده-005](ماده-005.md) | مادۀ پنجم |
+| [ماده-006](ماده-006.md) | مادۀ ششم |
+| [ماده-007](ماده-007.md) | مادۀ هفتم |
+| [ماده-008](ماده-008.md) | مادۀ هشتم |
+| [ماده-009](ماده-009.md) | مادۀ نهم |
+| [ماده-010](ماده-010.md) | مادۀ دهم |
+| [ماده-011](ماده-011.md) | مادۀ یازدهم |
+| [ماده-012](ماده-012.md) | مادۀ دوازدهم |
+| [ماده-013](ماده-013.md) | مادۀ سیزدهم |
