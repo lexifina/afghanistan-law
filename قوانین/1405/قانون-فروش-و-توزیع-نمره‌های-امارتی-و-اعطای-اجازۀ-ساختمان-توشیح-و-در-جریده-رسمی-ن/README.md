@@ -1,0 +1,6 @@
+# قانون فروش و توزیع نمره‌های امارتی و اعطای اجازۀ ساختمان توشیح و در جریده رسمی نشر گردید
+
+- Source: Ministry of Justice of Afghanistan (copy) (copy: Common Crawl CC-MAIN-2026-47 capture 20261107225324 of https://moj.gov.af/dr/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%81%D8%B1%D9%88%D8%B4-%D9%88-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D9%86%D9%85%D8%B1%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%AA%DB%8C-%D9%88-%D8%A7%D8%B9%D8%B7%D8%A7%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B2%DB%80-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%B4%DB%8C%D8%AD-%D9%88-%D8%AF%D8%B1-%D8%AC%D8%B1%DB%8C%D8%AF%D9%87-%D8%B1%D8%B3%D9%85%DB%8C-%D9%86%D8%B4%D8%B1-%DA%AF%D8%B1%D8%AF%DB%8C%D8%AF), <https://moj.gov.af/dr/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%81%D8%B1%D9%88%D8%B4-%D9%88-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D9%86%D9%85%D8%B1%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D8%A7%D8%B1%D8%AA%DB%8C-%D9%88-%D8%A7%D8%B9%D8%B7%D8%A7%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B2%DB%80-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%B4%DB%8C%D8%AD-%D9%88-%D8%AF%D8%B1-%D8%AC%D8%B1%DB%8C%D8%AF%D9%87-%D8%B1%D8%B3%D9%85%DB%8C-%D9%86%D8%B4%D8%B1-%DA%AF%D8%B1%D8%AF%DB%8C%D8%AF>
+- Date: 2026-04-22 (Solar Hijri date 1405/2/2 in text converted to Gregorian.)
+- Text layer: html
+- Units: full text (no article headings found)
