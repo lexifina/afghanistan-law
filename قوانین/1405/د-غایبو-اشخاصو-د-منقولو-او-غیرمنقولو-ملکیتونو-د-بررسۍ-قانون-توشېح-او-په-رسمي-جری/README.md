@@ -1,0 +1,6 @@
+# د غایبو اشخاصو د منقولو او غیرمنقولو ملکیتونو د بررسۍ قانون توشېح او په رسمي جریده کې خپور شو
+
+- Source: Ministry of Justice of Afghanistan (copy) (copy: Common Crawl CC-MAIN-2026-47 capture 20261112230744 of https://www.moj.gov.af/ps/%D8%AF-%D8%BA%D8%A7%DB%8C%D8%A8%D9%88-%D8%A7%D8%B4%D8%AE%D8%A7%D8%B5%D9%88-%D8%AF-%D9%85%D9%86%D9%82%D9%88%D9%84%D9%88-%D8%A7%D9%88-%D8%BA%DB%8C%D8%B1%D9%85%D9%86%D9%82%D9%88%D9%84%D9%88-%D9%85%D9%84%DA%A9%DB%8C%D8%AA%D9%88%D9%86%D9%88-%D8%AF-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8D-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%88%D8%B4%DB%90%D8%AD-%D8%A7%D9%88-%D9%BE%D9%87-%D8%B1%D8%B3%D9%85%D9%8A-%D8%AC%D8%B1%DB%8C%D8%AF%D9%87-%DA%A9%DB%90-%D8%AE%D9%BE%D9%88%D8%B1-%D8%B4%D9%88), <https://www.moj.gov.af/ps/%D8%AF-%D8%BA%D8%A7%DB%8C%D8%A8%D9%88-%D8%A7%D8%B4%D8%AE%D8%A7%D8%B5%D9%88-%D8%AF-%D9%85%D9%86%D9%82%D9%88%D9%84%D9%88-%D8%A7%D9%88-%D8%BA%DB%8C%D8%B1%D9%85%D9%86%D9%82%D9%88%D9%84%D9%88-%D9%85%D9%84%DA%A9%DB%8C%D8%AA%D9%88%D9%86%D9%88-%D8%AF-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8D-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%88%D8%B4%DB%90%D8%AD-%D8%A7%D9%88-%D9%BE%D9%87-%D8%B1%D8%B3%D9%85%D9%8A-%D8%AC%D8%B1%DB%8C%D8%AF%D9%87-%DA%A9%DB%90-%D8%AE%D9%BE%D9%88%D8%B1-%D8%B4%D9%88>
+- Date: 2026-05-22 (Solar Hijri date 1405/3/1 in text converted to Gregorian.)
+- Text layer: html
+- Units: full text (no article headings found)
