@@ -34,7 +34,11 @@ repeats. `In-force-basis:` gives the rule and quotes the instrument's own commen
 - `publication-as-at`: effective from signing or approval, a day the gazette entry does not give; dated the day
   the gazette was published, by which it was in force at the latest.
 
-An instrument whose commencement article the builder cannot read is held, not guessed. The gazette date is the
+- `no commencement clause; dated by Official Gazette publication (issue <no>, <date>)`: the instrument has no
+  commencement clause at all; it is dated the day the gazette published it.
+
+An instrument whose commencement article exists but the builder cannot read is held, not guessed. An instrument
+whose gazette date is unknown is held. The gazette date is the
 solar-hijri date the ministry's database gives (for gazettes it dates by the lunar calendar, the solar date in
 the gazette's own running head), converted to the Gregorian calendar. No date in this repository is the day we
 downloaded anything.
