@@ -7,6 +7,7 @@ This file is written by the build on 2026-10-29, the day the source data was ret
 | Source | Address | Retrieved | Licence |
 | --- | --- | --- | --- |
 | Ministry of Justice of Afghanistan, "Enforced Constitution of Afghanistan" | <https://moj.gov.af/en/enforced-constitution-afghanistan> | 2026-10-29 | No licence statement on the page; official publication of the ministry. |
+| nezamat.ir, web transcription of the Civil Code of 1977 and its three amending decrees (secondary copy; the Official Gazette text itself was not available) | <https://nezamat.ir/قانون-مدنی-افغانستان/> | 2026-11-30 | No licence statement; the page asks for its source to be cited. |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
