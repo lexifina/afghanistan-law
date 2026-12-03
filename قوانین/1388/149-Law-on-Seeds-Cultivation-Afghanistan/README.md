@@ -1,6 +1,0 @@
-# Law on Seeds Cultivation, Afghanistan
-
-- Source: Hugging Face (endomorphosis/ipfs_afghanistan_laws) (copie) (copy: Hugging Face dataset endomorphosis/ipfs_afghanistan_laws (copy of https://www.wipo.int/wipolex/en/legislation/details/13854)), <https://www.wipo.int/wipolex/en/legislation/details/13854>
-- Date: 2009-12-16 (Dataset date field 2009-12-16 (from endomorphosis/ipfs_afghanistan_laws))
-- Text layer: source-ocr
-- Units: full text (no article headings found)
