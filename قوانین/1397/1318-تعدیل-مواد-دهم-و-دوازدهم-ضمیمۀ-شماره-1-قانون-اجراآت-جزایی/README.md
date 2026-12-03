@@ -1,6 +1,0 @@
-# تعدیل مواد دهم و دوازدهم ضمیمۀ شماره (1) قانون اجراآت جزایی
-
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=5514>
-- Date: 2018-10-21 (Official Gazette issue 1318 publication date (١٣۹۷/۷/۲۹ Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital
-- Units: full text (no article headings found)
