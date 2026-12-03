@@ -1,6 +1,0 @@
-# تعدیل‌ برخی ‌از مواد اساسنامه شرکت ‌زراعتی‌ وادی‌ ننگرهار
-
-- Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=5507>
-- Date: 2018-10-02 (Official Gazette issue 1310 publication date (١٣۹۷/۷/۱۰ Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital
-- Units: full text (no article headings found)
