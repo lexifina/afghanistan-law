@@ -1,6 +1,6 @@
-# تعدیل نام وزارت تجارت و صنایع
+# تعدیل ‌نام وزارت ‌تجارت ‌و صنایع
 
 - Source: Ministry of Justice of Afghanistan (وزارت عدلیه), <http://laws.moj.gov.af/ShowLawPersian.aspx#id=5504>
-- Date: 2018-10-02 (Official Gazette issue 1310 publication date (1397/7/10 Solar Hijri, converted to Gregorian).)
-- Text layer: born-digital (legacy font text layer repaired from the embedded font)
+- Date: 2018-10-02 (Official Gazette issue 1310 publication date (١٣۹۷/۷/۱۰ Solar Hijri, converted to Gregorian).)
+- Text layer: born-digital
 - Units: full text (no article headings found)
