@@ -60,14 +60,14 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code wrote the deterministic parser; no model wrote or altered any legal text.
+- An AI model wrote the deterministic parser; no model wrote or altered any legal text.
 
 ## Gazette instruments (runner, from 2026-11-27)
 
@@ -96,4 +96,4 @@ remaining differences being wording differences between contents page and body. 
 from another publisher was found to compare with; it converts to 916 articles numbered without a gap.
 
 So far: 288 instruments (9,757 articles) from 634 gazettes read; 742 items held.
-The scripts were written by Claude Code (Claude Opus 5.5); no model wrote, translated or corrected legal text.
+The scripts were written by an AI model (an AI model); no model wrote, translated or corrected legal text.
